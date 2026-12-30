@@ -11,7 +11,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: github/ospo-reusable-workflows/.github/workflows/auto-labeler.yaml@10cfc2f9be5fce5e90150dfbffc7c0f4e68108ab
+    uses: github/ospo-reusable-workflows/.github/workflows/auto-labeler.yaml@60ed57f0f0abe2be3f64659b0670aebd7c48ae68
     with:
       config-name: release-drafter.yml
     secrets:
